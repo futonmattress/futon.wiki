@@ -61,6 +61,6 @@ If You Want Wood, select wood that will resist stress with time. Engineered timb
 
 Frames made from the composite Substance can be hardy and dependable in the brief term if you're on a small budget.
 
-The queen size [Futon Mattress](https://medium.com/@colorpop1102/best-futon-mattress-reviews-64caaf6a0f47) you choose should be one which is most appropriate for your entire needs. It ought to be a mix of design, comfort, versatility, and encourage. Each futon design has various benefits and levels of relaxation.
+The queen size [**Futon Mattress**](https://medium.com/@colorpop1102/best-futon-mattress-reviews-64caaf6a0f47) you choose should be one which is most appropriate for your entire needs. It ought to be a mix of design, comfort, versatility, and encourage. Each futon design has various benefits and levels of relaxation.
 
 Finally, the best futon mattress will Provide a double function for a sleeper and sitter. It should blend nicely with your décor, and also have the ability to withstand the Rigors of both sitting and sleeping with routine usage. 
