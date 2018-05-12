@@ -27,6 +27,6 @@ Frame -- Similar to beds, the structure Will also determine the dimensions of th
 
 Conclusion:
 
-We've introduced you a detailed guide on how to choose best futon Mattress that will provide you sufficient quantity of comfort and stability while you are sleeping or sitting in it. On the flip side, you will have sufficient space to put it in almost any room; it isn't important whether it is smaller room or flat.
+We've introduced you a detailed guide on how to choose **[best futon mattress](https://medium.com/@colorpop1102/best-futon-mattress-reviews-64caaf6a0f47)** that will provide you sufficient quantity of comfort and stability while you are sleeping or sitting in it. On the flip side, you will have sufficient space to put it in almost any room; it isn't important whether it is smaller room or flat.
 
-Finally, in the past most mattresses were uncomfortable, but nowadays, Manufacturers decided to make a convenient and comfy futon mattress That will give you the possibility to Enjoy all of the way. **[queen futon fb.com](https://www.facebook.com/bestfutonmattressreviews/)**
+Finally, in the past most mattresses were uncomfortable, but nowadays, Manufacturers decided to make a convenient and comfy futon mattress That will give you the possibility to Enjoy all of the way. 
