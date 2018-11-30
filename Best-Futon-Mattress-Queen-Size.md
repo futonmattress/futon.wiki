@@ -1,4 +1,4 @@
-Your **[queen size Futon mattress zone](http://futonszone.com/)** needs to be a long-lasting investment. It must add value to the present chairs and sleeping arrangements in your house or apartment.
+Your queen size & twin size Futon mattress needs to be a long-lasting investment, see more information about twin futon at: **[https://futonadvisors.com/twin-size-futon-mattress/](https://futonadvisors.com/twin-size-futon-mattress/)**. It must add value to the present chairs and sleeping arrangements in your house or apartment.
 
 If it is used by you As a sleeper just or for double function for a sleeper and couch, the options are wide-ranging. You will find fantastic brands that will assist you pick the ideal queen size futon mattress for your precise requirements.
 
